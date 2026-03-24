@@ -1,0 +1,68 @@
+---
+title: "RepWorkflows"
+format: html
+editor: visual
+---
+
+## Reproducible workflows
+
+-   A good rule is that your script should be max 500 lines
+
+-   If you commit to Git you don't have to worry about keeping explorative code
+
+-   You can also have a script with explorative code, and one clean script version
+
+-   At minimum have a data folder, function folder, scripts folder.
+
+-   Written section in the top of the script of what the code does (or a README File)
+
+-   The idea of pipelines is that it is based on functions..
+
+    -   Make many small functions and not one big function.
+
+    -   Function should be as a general possible
+
+    -   Easier to track errors
+
+    -   You can double click on function to get it up on a separate windown (or control + double
+        click)
+
+    -   You can have functions within functions (abstraction)
+
+-   Introduction to targets
+
+    -   Targets is a pipeline tool that help you keep track of steps. It is library(targets)
+
+    -   Visualization of workflow
+
+    -   Target will be an object within your r project root folder. To help set up file structure
+        use the use_targets() function
+
+    -   tar_read() can be used in the .qmd file
+
+-   Additional sources:
+
+    -   Trackdown - you can convert your qmd file into a google doc and then receive changes, and
+        then convert it back into qmd file. Some challenges though:
+
+        -   Need to set it up with your google account.
+
+        -   Does not show figures or code (big drawback)
+
+**Download course material**
+
+```{r}
+
+#only run once
+usethis::use_course("biostats-r/targets_workflow_svalbard", destdir = "C:\Users\ipa011\OneDrive - UiT Office 365\Jobb_UiT\OS_workshop_Hjerkinn_2025\Day4_ReproducibleWorkflows")
+
+#move to folder
+
+```
+
+```{r}
+#| echo: false
+
+```
+
+The `echo: false` option disables the printing of code (only output is displayed).

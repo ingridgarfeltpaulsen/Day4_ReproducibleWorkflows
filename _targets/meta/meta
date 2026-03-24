@@ -1,0 +1,12 @@
+name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
+raw_traits|stem|8b25a645d87690fc|d996af074d5d8044|5f66fe0c30ade5bb|740529433||t20405.4130028218s|s91972b|91972|rds|local|vector|||0.06||
+traits|stem|260cd05b92572349|6b4afa2784fffa3b|5fd67a2042e310a6|-223241305||t20405.4130043423s|s2037b|2037|rds|local|vector|||0.02||
+trait_figure|stem|c9b2cd7dccaa9a18|ece5222a35667929|512e2362a11d9f2a|1602146361||t20405.4130068605s|s256907b|256907|rds|local|vector|||0.06||
+model|stem|6bf7fa3c79f6d7d7|e5ee83b4e3b3dbdc|21606308a180dfbe|808688450||t20405.4130074086s|s4201b|4201|rds|local|vector|||0.01||
+file|stem|07aa313533398e61|b0bb97173c83d9af|2c530c1562a7fbd1|1735323524|C:/Users/ipa011/OneDrive - UiT Office 365/Jobb_UiT/OS_workshop_Hjerkinn_2025/Day4_ReproducibleWorkflows/data/PFTC4_Svalbard_2018_Gradient_Traits.csv|t20405.3364623674s|s1660203b|1660203|file|local|vector|||0.02||
+mod_area|object|aff1de880e3c0fed
+fit_model|function|135ff39326565aec
+.Random.seed|object|e564346e6a022fe7
+make_figure|function|5d42e051b464f66e
+cleaner|function|9f4263c8bb934ddb
+manuscript|stem|1b10f947471d493d|2310532075dcfecd|f7cd645343979cd1|-1793997187|target_quarto.html*target_quarto_files*target_quarto.qmd|t20405.4495893784s|s926283b|926283|file|local|vector|||11.35||
